@@ -2,10 +2,10 @@ cask "spyglass" do
   version "2.1.0"
   sha256 "939f88c3819e54d7ccb5ccae207ccca685bde686fb165660dbc49cf5b377ed9e"
 
-  url "https://github.com/magicelk235/spyglass/releases/download/v#{version}/Spyglass.dmg"
+  url "https://github.com/Wodiom/Spyglass/releases/download/v#{version}/Spyglass.dmg"
   name "Spyglass"
   desc "Quick Look previews for Markdown, code, archives and Google Drive files"
-  homepage "https://magicelklabs.com/spyglass/"
+  homepage "https://wodiom.com/spyglass/"
 
   auto_updates true
   depends_on macos: :sonoma
