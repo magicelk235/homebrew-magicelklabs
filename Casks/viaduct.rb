@@ -1,12 +1,13 @@
 cask "viaduct" do
-  version "1.1.0"
-  sha256 "69b75c33e19f68c1c53d0bec61604ae88910755ec9192f676aade322134fa687"
+  version "2.0.0"
+  sha256 "b3ce0f58341d3172726571b8c23a7449984e94393a1006252ed2e0663f925402"
 
-  url "https://github.com/magicelk235/viaduct-app/releases/download/v#{version}/Viaduct.dmg"
+  url "https://github.com/Wodiom/Viaduct-app/releases/download/v#{version}/Viaduct.dmg"
   name "Viaduct"
   desc "Converts Chrome extensions to native Safari extensions"
-  homepage "https://magicelklabs.com/"
+  homepage "https://wodiom.com/viaduct/"
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Viaduct.app"
